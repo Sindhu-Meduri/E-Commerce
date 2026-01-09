@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "name": "Smartphone",
+        "price": "699.00",
+        "rating": 4.5,
+        "category": "Electronics",
+        "image": "../images/smartphone.jpg",
+        "description": "A high-end smartphone with a powerful processor and excellent camera."
+    },
+    {
+        "id": 2,
+        "name": "Laptop",
+        "price": "1299.00",
+        "rating": 4.7,
+        "category": "Electronics",
+        "image": "../images/laptop.jpg",
+        "description": "A lightweight laptop with long battery life and high performance."
+    },
+    {
+        "id": 3,
+        "name": "Headphones",
+        "price": "199.00",
+        "rating": 4.3,
+        "category": "Electronics",
+        "image": "../images/headphones.jpg",
+        "description": "Noise-cancelling over-ear headphones with superior sound quality."
+    },
+    {
+        "id": 4,
+        "name": "Smartwatch",
+        "price": "299.00",
+        "rating": 4.4,
+        "category": "Electronics",
+        "image": "../images/smartwatch.jpg",
+        "description": "A sleek smartwatch with fitness tracking and notification features."
+    },  
+    {
+        "id": 5,
+        "name": "Camera",
+        "price": "499.00",
+        "rating": 4.6,
+        "category": "Electronics",
+        "image": "../images/camera.jpg",
+        "description": "A digital camera with high resolution and multiple shooting modes."
+    },
+    {
+        "id": 6,
+        "name": "Tablet",
+        "price": "399.00",
+        "rating": 4.2,
+        "category": "Electronics",
+        "image": "../images/tablet.jpg",
+        "description": "A versatile tablet perfect for work and entertainment on the go."
+    },
+    {
+        "id": 7,
+        "name": "Bluetooth Speaker",
+        "price": "149.00",
+        "rating": 4.1,
+        "category": "Electronics",
+        "image": "../images/speaker.jpg",
+        "description": "A portable Bluetooth speaker with rich sound and deep bass."
+    },
+    {
+        "id": 8,
+        "name": "Gaming Console",
+        "price": "499.00",
+        "rating": 4.8,
+        "category": "Electronics",
+        "image": "../images/console.jpg",
+        "description": "A next-gen gaming console with stunning graphics and immersive gameplay."
+    },
+    {
+        "id": 9,
+        "name": "Wireless Earbuds",
+        "price": "129.00",
+        "rating": 4.0,
+        "category": "Electronics",
+        "image": "../images/earbuds.jpg",
+        "description": "Compact wireless earbuds with excellent sound quality and battery life."
+    },
+    {
+        "id": 10,
+        "name": "4K TV",
+        "price": "999.00",
+        "rating": 4.5,
+        "category": "Electronics",
+        "image": "../images/tv.jpg",
+        "description": "A stunning 4K television with vibrant colors and smart features."
+    },
+    {
+        "id":11,
+        "name": "goggles",
+        "price": "50.00",
+        "rating": 4.3,
+        "category": "Fashion",
+        "image": "../images/goggles.jpg",
+        "description": "Stylish goggles perfect for outdoor activities and sports."
+    },
+    {
+        "id":12,
+        "name": "Jacket",
+        "price": "120.00",
+        "rating": 4.6,
+        "category": "Fashion",
+        "image": "../images/jacket.jpg",
+        "description": "A warm and trendy jacket suitable for all seasons."
+    },
+    {
+        "id":13,
+        "name": "Sneakers",
+        "price": "80.00",
+        "rating": 4.4,
+        "category": "Fashion",
+        "image": "../images/sneakers.jpg",
+        "description": "Comfortable and stylish sneakers for everyday wear."
+    },
+    {
+        "id":14,
+        "name": "Backpack",
+        "price": "70.00",
+        "rating": 4.2,
+        "category": "Fashion",
+        "image": "../images/backpack.jpg",
+        "description": "A durable backpack with multiple compartments for organization."
+    }
+]

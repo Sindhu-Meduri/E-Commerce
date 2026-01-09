@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Online Shopping</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">ShopEasy</div>
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for products, brands and more">
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                    <option value="Electronics">Electronics</option>
+                    <option value="Fashion">Fashion</option>
+                </select>
+            </div>
+
+            <div class="nav-links">
+                <a href="wishlist.html" class="cart-link">
+                    ❤️ Wishlist <span id="wishlistCount" class="cart-badge">0</span>
+                </a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart <span id="cartCount" class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </header>    
+
+    <main>
+        <div id="product-container"></div>
+    </main>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
